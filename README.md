@@ -95,9 +95,12 @@ survive independent-kernel replay.
 Generate the Harbor task view and validate the release:
 
 ```bash
-make harbor-tasks
 make check
 ```
+
+`make check` runs `make harbor-tasks` first, so it regenerates `harbor/tasks/`,
+replacing any previous export, and then validates the result. To validate an
+existing export without regenerating it, run `python3 harbor/export.py --check`.
 
 The generated `harbor/tasks/` directory is intentionally not tracked. See the
 [Harbor guide](harbor/README.md) for image construction and runner commands.

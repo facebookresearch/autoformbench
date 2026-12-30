@@ -17,7 +17,7 @@ DOCKER_PROXY_ARGS := --build-arg http_proxy --build-arg https_proxy \
 help:
 	@printf '%s\n' \
 	  'make harbor-tasks  Generate all source-free Harbor task directories.' \
-	  'make check         Verify Harbor task parity.' \
+	  'make check         Regenerate the Harbor tasks, then verify their parity.' \
 	  'make harbor-images Build the local agent and verifier OCI images.'
 
 harbor-tasks:
